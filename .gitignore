@@ -1,0 +1,10 @@
+/colecciones/nbproject/private/
+/colecciones/build/
+/colecciones/dist/
+/ListaDinamica/nbproject/private/
+/ListaDinamica/build/
+/LinkedList/nbproject/private/
+/LinkedList/build/
+/HashMapPractica/nbproject/private/
+/HashMapPractica/build/
+*.class
